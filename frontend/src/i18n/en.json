@@ -1,0 +1,11 @@
+{
+  "login": {
+    "welcome": "Welcome Back",
+    "subtitle": "Log in to access your portfolio builder",
+    "email": "Email",
+    "password": "Password",
+    "loginButton": "Log In",
+    "signupPrompt": "Don't have an account?",
+    "signupLink": "Sign up"
+  }
+}

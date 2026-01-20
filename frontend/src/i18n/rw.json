@@ -1,0 +1,11 @@
+{
+  "login": {
+    "welcome": "Murakaza Neza",
+    "subtitle": "Injira kugirango ubone umwubatsi w' ibikorwa byawe",
+    "email": "Imeli",
+    "password": "Ijambo ry'ibanga",
+    "loginButton": "Injira",
+    "signupPrompt": "Ntabwo ufite konti muri sisitemu?",
+    "signupLink": "Kora konti nshya"
+  }
+}
